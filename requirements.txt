@@ -1,0 +1,7 @@
+bitmex
+pandas
+matplotlib
+seaborn
+jupyter
+python-dotenv
+tqdm
