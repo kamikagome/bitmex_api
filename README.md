@@ -4,7 +4,6 @@ Analyze trading volume across traditional finance (TradFi) perpetual futures on 
 
 All scripts use the **public BitMEX API** — no API keys required.
 
-## Sample Output
 
 ### Volume Market Share
 ### Daily Trading Volume (7-day Moving Average)
