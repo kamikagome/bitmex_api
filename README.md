@@ -7,20 +7,9 @@ All scripts use the **public BitMEX API** — no API keys required.
 ## Sample Output
 
 ### Volume Market Share
-
-![Volume Market Share](output/volume_market_share_pie.png)
-
 ### Daily Trading Volume (7-day Moving Average)
-
-![Daily Volume](output/volume_daily_lines.png)
-
 ### Total Cumulative Turnover
-
-![Cumulative Turnover](output/volume_cumulative_bar.png)
-
 ### Average Daily Volume Ranking
-
-![Avg Daily Ranking](output/volume_avg_daily_ranking.png)
 
 ## Key Findings
 
